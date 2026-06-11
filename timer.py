@@ -136,7 +136,8 @@ def main():
             run_timer(MAP[choice])
             input(f"  {DIM}Presiona Enter para continuar...{RESET}")
         else:
-            pass  # invalid input, just redraw
+            print(f"\n  {RED}Opción no válida. Intenta de nuevo.{RESET}")
+            time.sleep(1)
 
 
 if __name__ == "__main__":
